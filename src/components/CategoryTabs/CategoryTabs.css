@@ -1,0 +1,89 @@
+.category-tabs-wrapper {
+    position: relative;
+    display: flex;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #e0e0e0;
+
+}
+
+.category-tabs-container {
+    overflow-x: auto;
+    flex: 1;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.category-tabs-container::-webkit-scrollbar {
+    display: none;
+}
+
+.category-tabs {
+    display: flex;
+    gap: 25px;
+
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+
+.tab {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    white-space: nowrap;
+    padding-bottom: 5px;
+    transition: color 0.2s ease;
+}
+
+.tab.active {
+    color: #333;
+    font-weight: bold;
+    border-bottom: 2px solid #333;
+}
+
+.tab:hover {
+    color: #000;
+}
+
+.scroll-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 36px;
+    height: 100%;
+    background: rgba(255, 255, 255, 1);
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    transition: all 0.2s ease;
+    color: #333;
+    box-shadow: -20px -10px 18px rgba(211, 206, 206, 0.15);
+}
+
+.scroll-arrow:hover {
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    color: #000;
+}
+
+.scroll-arrow-left {
+    left: 0;
+}
+
+.scroll-arrow-right {
+    right: 0;
+}
+
+@media (max-width: 900px) {
+    .category-tabs {
+        gap: 15px;
+    }
+
+    .scroll-arrow {
+        width: 32px;
+        height: 32px;
+    }
+}

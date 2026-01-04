@@ -1,0 +1,33 @@
+.language-buttons {
+    display: flex;
+    
+}
+
+.lang-btn {
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.lang-btn.active {
+    background-color: #333;
+    color: #fff;
+    border-color: #333;
+}
+
+.lang-btn:hover {
+    background-color: #eee;
+}
+
+.lang-btn.active:hover {
+    background-color: #333;
+}
+
+@media (max-width: 600px) {
+    .lang-btn {
+        padding: 4px 10px;
+        font-size: 11px;
+    }
+}
