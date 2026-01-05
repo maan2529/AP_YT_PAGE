@@ -21,3 +21,11 @@
         grid-template-columns: 1fr;
     }
 }
+
+.no-videos {
+    text-align: center;
+    padding: 40px;
+    font-size: 18px;
+    color: #666;
+    grid-column: 1 / -1;
+}

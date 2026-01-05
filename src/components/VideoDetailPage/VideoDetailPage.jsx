@@ -90,6 +90,7 @@ function VideoDetailPage() {
 
             <div className="video-player-container">
                 <iframe
+                    
                     className="video-player"
                     src={embedUrl}
                     title={video.title}

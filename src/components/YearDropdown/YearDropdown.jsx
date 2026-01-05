@@ -1,8 +1,15 @@
-import { useState, useRef, useEffect } from 'react';
+import { useState, useRef, useEffect, useMemo } from 'react';
 import './YearDropdown.css';
 
 function YearDropdown(props) {
-    let years = ['2024', '2023', '2022', '2021', '2020', '2019', '2018', '2017', '2016', '2015', '2014', '2013'];
+
+
+    const currentYear = new Date().getFullYear();
+
+    const years = useMemo(() => {
+        return Array.from({ length: 12 }, (_, i) => String(currentYear - i ));
+    }, [])
+
 
     let [isOpen, setIsOpen] = useState(false);
     let dropdownRef = useRef(null);
@@ -56,7 +63,7 @@ function YearDropdown(props) {
                     >
                         Year
                     </div>
-                    {years.map(function (year) {
+                    {years && years.map(function (year) {
                         return (
                             <div
                                 key={year}

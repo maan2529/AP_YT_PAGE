@@ -68,21 +68,41 @@ function VideoCard({ video }) {
     }
 
     return (
-        <div className="video-card" onClick={handleClick}>
-            <div className="thumbnail-container">
-                <img
-                    className="thumbnail"
-                    src={video.video.thumbnailURL}
-                    alt={video.title}
-                />
-                <span className="duration">
-                    {formatDuration(video.video.durationInSeconds)}
-                </span>
+
+        <div>
+            <div className="video-card" onClick={handleClick}>
+                <div className="thumbnail-container">
+                    <img
+                        className="thumbnail"
+                        src={video.video.thumbnailURL}
+                        alt={video.title}
+                    />
+                    <span className="duration">
+                        {formatDuration(video.video.durationInSeconds)}
+                    </span>
+                </div>
+                <div className="video-details">
+                    <h3 className="video-title">{video.title}</h3>
+                    <p className="video-meta">
+                        {formatViews(video.viewCount)} views · {getTimeAgo(video.publishedAt)}
+                    </p>
+
+                </div>
             </div>
-            <h3 className="video-title">{video.title}</h3>
-            <p className="video-meta">
-                {formatViews(video.viewCount)} views · {getTimeAgo(video.publishedAt)}
-            </p>
+
+            {video.tags && video.tags.length > 0 && (
+                <div className="tags-container">
+                    {video.tags.slice(0, 2).map((tag, index) => (
+                        <span key={index} className="tag">
+                            {tag}
+                        </span>
+                    ))}
+                    <span className="tag">
+                        +{video.tags.length - 2}
+                    </span>
+                </div>
+            )}
+
         </div>
     );
 }
