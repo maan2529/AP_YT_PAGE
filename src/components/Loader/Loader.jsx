@@ -4,11 +4,18 @@ import { BarLoader, ClipLoader, SyncLoader } from "react-spinners";
 const override = {
     display: "block",
     margin: "0 auto",
+    width: "30px",
+    height: "30px"
 };
 
+const override_loader_two = {
+    display: "block",
+    margin: "0 auto",
 
+
+};
 export function Loader(props) {
-    const color = "#111";
+    const color = "#cf8484ff";
     const loading = props.loading !== undefined ? props.loading : true;
 
     return (
@@ -36,7 +43,7 @@ export function LoaderTwo(props) {
             <SyncLoader
                 color={color}
                 loading={loading}
-                cssOverride={override}
+                cssOverride={override_loader_two}
                 size={10}
                 aria-label="Loading Spinner"
                 data-testid="loader"

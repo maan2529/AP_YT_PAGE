@@ -1,24 +1,27 @@
 .language-buttons {
     display: flex;
-    
+
 }
 
 .lang-btn {
-    padding: 8px 15px;
+    padding: 6px 12px;
     border: 1px solid #ccc;
     background-color: #fff;
     cursor: pointer;
-    font-size: 13px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+    font-family: sans-serif;
 }
 
 .lang-btn.active {
-    background-color: #333;
+    background-color: #494848;
     color: #fff;
     border-color: #333;
 }
 
 .lang-btn:hover {
-    background-color: #eee;
+    background-color: #f1f5f4;
 }
 
 .lang-btn.active:hover {

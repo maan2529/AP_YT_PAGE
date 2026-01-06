@@ -51,7 +51,7 @@
 
 .video-detail-title {
     font-size: 18px;
-    font-weight: bold;
+    /* font-weight: bold; */
     color: #333;
     margin-bottom: 10px;
     line-height: 1.4;
@@ -70,15 +70,7 @@
     margin-bottom: 25px;
 }
 
-.tag {
-    padding: 6px 12px;
-    background-color: #fff;
-    border: 1px solid #ddd;
-    border-radius: 3px;
-    font-size: 12px;
-    color: #333;
-    cursor: pointer;
-}
+
 
 .tag:hover {
     background-color: #f5f5f5;
@@ -92,7 +84,7 @@
 
 .description-title {
     font-size: 12px;
-    font-weight: bold;
+    /* font-weight: bold; */
     color: #c85000;
     margin-bottom: 10px;
     letter-spacing: 0.5px;

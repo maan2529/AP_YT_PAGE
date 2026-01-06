@@ -7,7 +7,7 @@ function YearDropdown(props) {
     const currentYear = new Date().getFullYear();
 
     const years = useMemo(() => {
-        return Array.from({ length: 12 }, (_, i) => String(currentYear - i ));
+        return Array.from({ length: 12 }, (_, i) => String(currentYear - i));
     }, [])
 
 
@@ -62,6 +62,11 @@ function YearDropdown(props) {
                         onClick={function () { handleYearSelect(''); }}
                     >
                         Year
+                        {props.selectedYear === '' && (
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ marginLeft: 'auto' }}>
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                        )}
                     </div>
                     {years && years.map(function (year) {
                         return (
@@ -71,6 +76,11 @@ function YearDropdown(props) {
                                 onClick={function () { handleYearSelect(year); }}
                             >
                                 {year}
+                                {props.selectedYear === year && (
+                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ marginLeft: 'auto' }}>
+                                        <polyline points="20 6 9 17 4 12"></polyline>
+                                    </svg>
+                                )}
                             </div>
                         );
                     })}

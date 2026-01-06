@@ -3,14 +3,14 @@
     justify-content: space-between;
     align-items: center;
     margin-bottom: 25px;
-    
+
 }
 
 .logo {
     font-size: 28px;
-    font-weight: bold;
+    font-family: neue-haas-grotesk-text, Inter var, Inter, ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
     color: #333;
-    font-weight: 900;
+    font-weight: 700;
 }
 
 @media (max-width: 600px) {

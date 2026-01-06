@@ -117,16 +117,7 @@ function VideoDetailPage() {
                     </div>
                 )}
 
-                <div className="video-tags">
-                    <span className="tag">Bhagavad Gita</span>
-                    <span className="tag">Ego</span>
-                    <span className="tag">Action (Karma)</span>
-                    <span className="tag">Desire</span>
-                    <span className="tag">Self-Observation</span>
-                    <span className="tag">Desireless Action (Nishkam Karma)</span>
-                    <span className="tag">Spirituality</span>
-                    <span className="tag">Authority (Adhikaar)</span>
-                </div>
+               
 
                 <div className="video-description">
                     <h3 className="description-title">DESCRIPTION</h3>
