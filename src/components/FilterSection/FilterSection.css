@@ -17,8 +17,11 @@
         flex-direction: row;
         align-items: flex-start;
         gap: 10px;
-        padding-bottom: 1px;
+        padding-bottom: 10px;
+        position: sticky;
+        top: 45px;
+        z-index: 90;
+        margin-bottom: 0px;
         /* top: 40px; */
-
     }
 }

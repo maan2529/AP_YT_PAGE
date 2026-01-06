@@ -8,12 +8,13 @@
     font-family: Arial, sans-serif;
     background-color: #fff;
     color: #333;
-    padding: 20px 40px;
+    padding: 20px 60px;
     min-height: 100vh;
 }
 
 @media (max-width: 600px) {
     .youtube-page {
-        padding: 15px;
+        padding:  15px;
+        
     }
 }

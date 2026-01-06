@@ -1,5 +1,6 @@
 import { useNavigate } from 'react-router-dom';
 import './VideoCard.css';
+import { Skeleton } from '@mui/material';
 
 function VideoCard({ video }) {
 
@@ -69,14 +70,31 @@ function VideoCard({ video }) {
 
     return (
 
-        <div>
+        <div className='video-card-container'>
             <div className="video-card" onClick={handleClick}>
                 <div className="thumbnail-container">
-                    <img
-                        className="thumbnail"
-                        src={video.video.thumbnailURL}
-                        alt={video.title}
-                    />
+                    {
+                        video.video.thumbnailURL ? (
+                            <img
+                                className="thumbnail"
+                                src={video.video.thumbnailURL}
+                                alt={video.title}
+                            />
+                        ) : (
+                            <Skeleton
+                                sx={{
+                                    width: '100%',
+                                    height: '100%',
+                                    position: 'absolute',
+                                    top: 0,
+                                    left: 0,
+                                    bgcolor: 'grey.200'
+                                }}
+                                animation="wave"
+                                variant="rectangular"
+                            />
+                        )
+                    }
                     <span className="duration">
                         {formatDuration(video.video.durationInSeconds)}
                     </span>

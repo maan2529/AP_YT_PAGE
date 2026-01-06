@@ -15,10 +15,11 @@
     color: rgb(0, 0, 0);
     height: 40px;
     box-sizing: border-box;
-   
+
 }
 
-.year-dropdown-trigger:active {
+.year-dropdown-trigger:active,
+.year-dropdown-trigger.open {
     border-color: #666;
     background-color: #151414;
     color: white;
@@ -92,6 +93,5 @@
         padding: 10px 10px;
         font-size: 13px;
         height: 32px;
-
     }
 }

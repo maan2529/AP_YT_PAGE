@@ -5,7 +5,7 @@ import Header from '../Header/Header';
 import CategoryTabs from '../CategoryTabs/CategoryTabs';
 import FilterSection from '../FilterSection/FilterSection';
 import VideoGrid from '../VideoGrid/VideoGrid';
-import { Loader, LoaderTwo } from '../Loader/Loader';
+import { Loader, LoaderTwo, InitialLoader } from '../Loader/Loader';
 import './YouTubePage.css';
 
 function YouTubePage() {
@@ -73,7 +73,6 @@ function YouTubePage() {
         setOffset(1);
         setHasMore(true);
         setLoading(true);
-        setIsInitialLoad(true);
 
 
         let orderBy = getOrderBy();
@@ -178,6 +177,8 @@ function YouTubePage() {
             />
 
             {isInitialLoad ? (
+                <InitialLoader />
+            ) : loading && videos.length === 0 ? (
                 <div className="loading-container">
                     <Loader />
                 </div>
@@ -185,7 +186,7 @@ function YouTubePage() {
                 <VideoGrid videos={videos} />
             )}
 
-            {!isInitialLoad && (
+            {!isInitialLoad && videos.length > 0 && (
                 <LoaderTwo
                     loaderRef={loaderRef}
                     loading={loading}

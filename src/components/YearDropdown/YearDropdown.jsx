@@ -38,7 +38,7 @@ function YearDropdown(props) {
 
     return (
         <div className="year-dropdown" ref={dropdownRef}>
-            <div className="year-dropdown-trigger" onClick={toggleDropdown}>
+            <div className={"year-dropdown-trigger" + (isOpen ? " open" : "")} onClick={toggleDropdown}>
                 <span>{props.selectedYear || 'Year'}</span>
                 <svg
                     className={"dropdown-arrow" + (isOpen ? " open" : "")}
